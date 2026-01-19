@@ -1,0 +1,22 @@
+{
+  "contracts": {
+    "sepolia": {
+      "address": "0x15524f879f4A2C9a49CE384F1f92838758733794",
+      "contractName": "ProtoCoinEEOFT"
+    },
+    "base-sepolia": {
+      "address": "0x5b404eAeEdc91178a4BE0C464e81BA19E98e4A3B", 
+      "contractName": "ProtoCoinEEOFT"
+    }
+  },
+  "pathways": [
+    {
+      "from": "sepolia",
+      "to": "base-sepolia"
+    },
+    {
+      "from": "base-sepolia", 
+      "to": "sepolia"
+    }
+  ]
+}
